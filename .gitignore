@@ -1,0 +1,16 @@
+# segredos / dados pessoais
+.env
+owner.json
+profile/
+
+# ambiente e cache
+.venv/
+__pycache__/
+*.pyc
+
+# arquivos gerados (grandes, temporarios)
+work/*
+!work/rascunhos_prompts.md
+output/
+test/
+shots/
